@@ -141,6 +141,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 ### Rust
 
 - [c2pa-rs](https://github.com/contentauth/c2pa-rs) - Official Rust SDK for creating and validating C2PA manifests. The reference implementation.
+- [VeriDAW](https://github.com/veridaw/veridaw-public) - Offline Rust/WASM DAW provenance auditor and C2PA JUMBF sealer (`org.veridaw.audit`) for Ableton Live workflows (GNU AGPL-3.0).
 
 ### JavaScript/TypeScript
 
